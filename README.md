@@ -16,6 +16,7 @@
 </p>
 
 <p align="center">
+  <a href="https://portfolio-site-lemon-eight-53.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-DBEAFE?style=for-the-badge&logo=vercel&logoColor=000000" /></a>
   <a href="https://github.com/RyanTran-825"><img src="https://img.shields.io/badge/GitHub-DBEAFE?style=for-the-badge&logo=github&logoColor=1E3A5F" /></a>
   <a href="https://www.facebook.com/share/1LBH7v2RA1/"><img src="https://img.shields.io/badge/Facebook-DBEAFE?style=for-the-badge&logo=facebook&logoColor=1877F2" /></a>
   <a href="mailto:nhaphuong.754467@gmail.com"><img src="https://img.shields.io/badge/Email-DBEAFE?style=for-the-badge&logo=gmail&logoColor=EA4335" /></a>
@@ -121,6 +122,7 @@ A human-resource management project exploring graph data modeling and queries.
 </p>
 
 <p align="center">
+  <a href="https://portfolio-site-lemon-eight-53.vercel.app/">Portfolio</a> ·
   <a href="mailto:nhaphuong.754467@gmail.com">Email</a> ·
   <a href="https://github.com/RyanTran-825">GitHub</a> ·
   <a href="https://www.facebook.com/share/1LBH7v2RA1/">Facebook</a>
